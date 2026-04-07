@@ -5,13 +5,10 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/proxy-api': {
+      '/cms': {
         target: 'https://catalog-management-system-dev-ak3ogf6zea-uc.a.run.app',
         changeOrigin: true,
         secure: false,
-        headers: {
-          'x-internal-call': 'true'
-        }
       }
     }
   }
